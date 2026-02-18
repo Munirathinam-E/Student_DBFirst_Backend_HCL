@@ -1,0 +1,6 @@
+@StudHCLDBFirst_HostAddress = http://localhost:5037
+
+GET {{StudHCLDBFirst_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
